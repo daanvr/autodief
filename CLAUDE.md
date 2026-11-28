@@ -27,7 +27,7 @@ Standaard wordt elke open issue van **daanvr** of **Ikzor** meteen opgepakt en l
 2. Verhoog `nr` in `js/version.js` en zet de versie bovenaan in `versies/versions.json`.
 3. Bouw en test (zie onder).
 4. `python3 tools/release.py stamp` en `python3 tools/release.py index`.
-5. Commit, `git tag -a vN+1`, en `git push origin main --tags`.
+5. Commit, `git tag -a vN+1`, en `git push origin main --tags`. Altijd direct naar `main`: geen andere branch en geen pull request.
    Kleine reparatie aan een net uitgebrachte versie: verhoog `patch` in `js/version.js`, stamp, en tag `vN.patch`. Bij een nieuwe `nr` gaat `patch` terug naar 0.
 6. Wacht tot Pages gebouwd is. Controleer live de root, `/vN/` en `/versies/`.
    Verwijder na een live-test je eigen `autodief.save.vN` en `autodief.imported.vN` uit localStorage.
